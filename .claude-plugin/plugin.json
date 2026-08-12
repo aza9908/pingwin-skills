@@ -1,0 +1,11 @@
+{
+  "name": "pingwin",
+  "version": "1.0.0",
+  "description": "Спек-ориентированная разработка на русском: от идеи до выложенного продукта через цепочку скиллов",
+  "homepage": "https://airl.kz",
+  "author": {
+    "name": "AIRL",
+    "email": "hello@airl.kz"
+  },
+  "keywords": ["spec-driven-development", "specification", "constitution", "plan", "tasks", "implement", "analyze", "checklist", "ui", "security", "deploy", "vibecoding", "russian"]
+}
